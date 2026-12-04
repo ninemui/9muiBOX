@@ -17,7 +17,7 @@
 # Player Types: 1 = IJK, 2 = EXO, 0 = system
 
 "sites":[
-{"key":"csp_Ninemui","name":"👒ninemui 1119","type":3,"api":"csp_Ninemui","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"csp_Ninemui","name":"👒ninemui 1204","type":3,"api":"csp_Ninemui","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"csp_本地視訊","name":"📂本地視訊","type":3,"api":"csp_LocalFile","jar":"./jar/panda1123.jar","searchable":0,"quickSearch":0,"filterable":0,"type_flag":1},
 {"key":"豆瓣indexs","name":"🔍豆瓣","type":3,"indexs":1,"api":"csp_DouDouGuard","jar":"./jar/cc_20240419.jpg","searchable":0,"changeable":0},
 {"key":"xyqxbpq_歐樂","name":"🍄歐樂影院💢","type":3,"api":"csp_XBPQ","jar":"./jar/xyqxbpq.jar","searchable":1,"quickSearch":1,"filterable":1,"ext":"./lib/9mui-歐樂影院.json"},
@@ -40,7 +40,6 @@
 {"key":"PY_CNFLIX","name":"😀CNFLIX","type":3,"api":"./py/CNFLIX.py","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"PY_ZIP0影視","name":"😀ZIP0影視","type":3,"api":"./py/ZIP0影視.py","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"PY_鹹魚影視","name":"😀鹹魚影視","type":3,"api":"./py/鹹魚影視.py","searchable":1,"quickSearch":1,"filterable":1},
-{"key":"PY_劇下飯4K","name":"😀劇下飯4K","type":3,"api":"./py/劇下飯4K.py","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"fm_cs_優視頻","name":"😚優視頻","type":3,"changeable":1,"api":"csp_Uvod","jar":"./jar/fm_cs.jar","searchable":1,"playerType":2,"filterable":1},
 
 
@@ -105,12 +104,6 @@
 {"key":"csp_xml_極速資源","name":"🐼極速資源","type":1,"api":"https://jszyapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1,"playUrl":"","playerType":2,"categories":["内地剧","韩剧","欧美剧","香港剧","日剧","台湾剧","马泰剧","短剧","灾难片","悬疑片","犯罪片","奇幻片","动作片","爱情片","喜剧片","科幻片","剧情片","动画片","恐怖片","战争片","记录片","伦理片","大陆综艺","港台综艺","日韩综艺","欧美综艺","中国动漫","日本动漫","欧美动漫"]},
 
 
-//動漫
-{"key":"動漫","name":"☛┃動漫┃☚","type":3,"api":"csp_動漫","searchable":1,"quickSearch":1,"filterable":1},
-{"key":"drpy_動漫_NT動漫","name":"🥇💢NT動漫","type":3,"api":"./drpy_lib/drpy2.min.js","ext":"./js/NT動漫.js"},
-{"key":"drpy_動漫_去看吧","name":"🥇💢去看吧動漫","type":3,"api":"./drpy_lib/drpy2.min.js","ext":"./js/去看吧.js"},
-{"key":"drpy_動漫_怡萱動漫","name":" 🥇💢怡萱動漫","type":3,"api":"./drpy_lib/drpy2.min.js","ext":"./js/怡萱動漫.js"},
-{"key":"drpy_動漫_58動漫","name":"🥇💢58動漫","type":3,"api":"./drpy_lib/drpy2.min.js","ext":"./js/58動漫.js"},
 
 
 //duplicate
