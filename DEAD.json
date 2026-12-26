@@ -38,6 +38,7 @@
 {"key":"PY_紅果短劇最終版","name":"🍉紅果短劇🍙","type":3,"api":"./py/紅果短劇最終版.py","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"Amns_紅果短劇","name":"🍉紅果短劇2🍙","type":3,"api":"csp_HgggAmns","jar":"./jar/1.png","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"PY_劇下飯4K","name":"😀劇下飯4K","type":3,"api":"./py/劇下飯4K.py","searchable":1,"quickSearch":1,"filterable":1},
+{"key":"Amns-omjar_JPian","name":"🎯薦片","type":3,"api":"csp_JPianAmns","jar":"./jar/omjar.png","searchable":1,"filterable":1,"quickSearch":1,"changeable":1,"ext":"./lib/jpian.json"},
 
 
 //API - DEAD!
